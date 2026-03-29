@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aras Reklam Moto Aksesuar</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Üst Bar -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <a href="tel:05453505841"><i class="fab fa-whatsapp"></i>05453505841</a>
+      <a href="mailto:info@arasreklam.com"><i class="fas fa-envelope"></i> info@arasreklam.com</a>
+    </div>
+    <div class="top-bar-right">
+      <a href="#">Bayilik Başvuru Formu</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-main">ARAS</span>
+        <span class="logo-sub">REKLAM<br><small>MOTO AKSESUAR</small></span>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Ürünün adını ya da stok kodunu yazınız" />
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="#"><i class="fas fa-store"></i> Bayi Girişi</a>
+        <a href="#"><i class="fas fa-user"></i> Giriş/Üyelik</a>
+        <a href="#" class="cart"><i class="fas fa-shopping-cart"></i> Sepet <span class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="navbar">
+    <ul>
+      <li class="has-mega">
+        <a href="#" class="mega-trigger">MARKALAR <i class="fas fa-chevron-down"></i></a>
+        <!-- MEGA MENU -->
+        <div class="mega-menu">
+          <div class="mega-brands">
+            <div class="brand-item active" data-brand="bmw">
+              <img src="logos/Bmw.png" alt="BMW"/>
+              <span>BMW</span>
+            </div>
+            <div class="brand-item" data-brand="honda">
+              <img src="logos/honda.png" alt="HONDA"/>
+              <span>HONDA</span>
+            </div>
+            <div class="brand-item" data-brand="yamaha">
+              <img src="logos/Yamaha.png" alt="YAMAHA"/>
+              <span>YAMAHA</span>
+            </div>
+            <div class="brand-item" data-brand="bajaj">
+              <img src="logos/Bajaj (1).png" alt="BAJAJ"/>
+              <span>BAJAJ</span>
+            </div>
+            <div class="brand-item" data-brand="kawasaki">
+              <img src="logos/Kawasaki (1).png" alt="KAWASAKİ"/>
+              <span>KAWASAKİ</span>
+            </div>
+            <div class="brand-item" data-brand="ktm">
+              <img src="logos/KTM (1).png" alt="KTM"/>
+              <span>KTM</span>
+            </div>
+            <div class="brand-item" data-brand="suzuki">
+              <img src="logos/suzuki (1).png" alt="SUZUKİ"/>
+              <span>SUZUKİ</span>
+            </div>
+            <div class="brand-item" data-brand="mondial">
+              <img src="logos/mondial.png" alt="MONDİAL"/>
+              <span>MONDİAL</span>
+            </div>
+            <div class="brand-item" data-brand="voge">
+              <img src="logos/VOGE (1).png" alt="VOGE"/>
+              <span>VOGE</span>
+            </div>
+            <div class="brand-item" data-brand="cfmoto">
+              <img src="logos/cflogo.png" alt="CF MOTO"/>
+              <span>CF MOTO</span>
+            </div>
+
+            <div class="brand-item" data-brand="rks">
+              <img src="logos/rkslogo.png" alt="RKS"/>
+              <span>RKS</span>
+            </div>
+            <div class="brand-item" data-brand="kuba">
+              <img src="logos/kuba.png" alt="KUBA"/>
+              <span>KUBA</span>
+            </div>
+            <div class="brand-item" data-brand="arora">
+              <img src="logos/ARORA (1).png" alt="ARORA"/>
+              <span>ARORA</span>
+            </div>
+            <div class="brand-item" data-brand="kanuni">
+              <img src="logos/Kanuni (1).png" alt="KANUNİ"/>
+              <span>KANUNİ</span>
+            </div>
+            <div class="brand-item" data-brand="tvs">
+              <img src="logos/TVS.png" alt="TVS"/>
+              <span>TVS</span>
+            </div>
+            <div class="brand-item" data-brand="vespa">
+              <img src="logos/Vespa (1).png" alt="VESPA"/>
+              <span>VESPA</span>
+            </div>
+            <div class="brand-item" data-brand="benelli">
+              <img src="logos/Benelli.png" alt="BENELLİ"/>
+              <span>BENELLİ</span>
+            </div>
+            <div class="brand-item" data-brand="hero">
+              <img src="logos/Hero-logo (1).png" alt="HERO"/>
+              <span>HERO</span>
+            </div>
+            <div class="brand-item" data-brand="hyosung">
+              <img src="logos/Hyosung.png" alt="HYOSUNG"/>
+              <span>HYOSUNG</span>
+            </div>
+            <div class="brand-item" data-brand="musatti">
+              <img src="logos/MUSATTI.png" alt="MUSATTI"/>
+              <span>MUSATTI</span>
+            </div>
+          </div>
+          <div class="mega-models">
+            <!-- BMW -->
+            <div class="model-panel active" data-panel="bmw">
+              <a href="marka.html?marka=bmw&model=gs" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>GS</span></a>
+              <a href="marka.html?marka=bmw&model=r1150gs" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>R 1150 GS</span></a>
+              <a href="marka.html?marka=bmw&model=r1200gs" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>R 1200 GS</span></a>
+              <a href="marka.html?marka=bmw&model=s1000rr" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>S 1000 RR</span></a>
+              <a href="marka.html?marka=bmw&model=g310r" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>G 310 R</span></a>
+              <a href="marka.html?marka=bmw&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <!-- HONDA -->
+            <div class="model-panel" data-panel="honda">
+              <a href="marka.html?marka=honda&model=cbr600" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>CBR 600</span></a>
+              <a href="marka.html?marka=honda&model=cbr1000" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>CBR 1000</span></a>
+              <a href="marka.html?marka=honda&model=cb500" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>CB 500</span></a>
+              <a href="marka.html?marka=honda&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <!-- YAMAHA -->
+            <div class="model-panel" data-panel="yamaha">
+              <a href="marka.html?marka=yamaha&model=r1" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>R1</span></a>
+              <a href="marka.html?marka=yamaha&model=r3" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>R3</span></a>
+              <a href="marka.html?marka=yamaha&model=mt07" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>MT-07</span></a>
+              <a href="marka.html?marka=yamaha&model=mt09" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>MT-09</span></a>
+              <a href="marka.html?marka=yamaha&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <!-- Diğer markalar için varsayılan panel -->
+            <div class="model-panel" data-panel="bajaj">
+              <a href="marka.html?marka=bajaj&model=pulsar" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>PULSAR</span></a>
+              <a href="marka.html?marka=bajaj&model=dominar" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>DOMINAR</span></a>
+              <a href="marka.html?marka=bajaj&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <div class="model-panel" data-panel="kawasaki">
+              <a href="marka.html?marka=kawasaki&model=ninja400" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>NINJA 400</span></a>
+              <a href="marka.html?marka=kawasaki&model=z900" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>Z 900</span></a>
+              <a href="marka.html?marka=kawasaki&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <div class="model-panel" data-panel="ktm">
+              <a href="marka.html?marka=ktm&model=duke390" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>DUKE 390</span></a>
+              <a href="marka.html?marka=ktm&model=rc390" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>RC 390</span></a>
+              <a href="marka.html?marka=ktm&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <div class="model-panel" data-panel="suzuki">
+              <a href="marka.html?marka=suzuki&model=gsxr" class="model-card"><div class="model-img"><i class="fas fa-motorcycle"></i></div><span>GSX-R</span></a>
+              <a href="marka.html?marka=suzuki&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a>
+            </div>
+            <div class="model-panel" data-panel="mondial"><a href="marka.html?marka=mondial&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="voge"><a href="marka.html?marka=voge&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="cfmoto"><a href="marka.html?marka=cfmoto&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+
+            <div class="model-panel" data-panel="rks"><a href="marka.html?marka=rks&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="kuba"><a href="marka.html?marka=kuba&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="arora"><a href="marka.html?marka=arora&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="kanuni"><a href="marka.html?marka=kanuni&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="tvs"><a href="marka.html?marka=tvs&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="vespa"><a href="marka.html?marka=vespa&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="benelli"><a href="marka.html?marka=benelli&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="hero"><a href="marka.html?marka=hero&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="hyosung"><a href="marka.html?marka=hyosung&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+            <div class="model-panel" data-panel="musatti"><a href="marka.html?marka=musatti&model=universal" class="model-card"><div class="model-img"><i class="fas fa-globe"></i></div><span>UNIVERSAL</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">TANK PAD <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Tank Pad</a></li>
+          <li><a href="#">Universal Tank Pad</a></li>
+          <li><a href="#">Mesnet Pad</a></li>
+          <li><a href="#">Tank Pad Set</a></li>
+          <li><a href="#">Depo Kapak Pad</a></li>
+          <li><a href="#">Yan Pad</a></li>
+          <li><a href="#">Ara Pad</a></li>
+          <li><a href="#">Far Pad</a></li>
+          <li><a href="#">Yan Ayak Pad</a></li>
+          <li><a href="#">Yan Grenaj Pad</a></li>
+          <li><a href="#">Dizlik Pad</a></li>
+          <li><a href="#">Kuyruk Pad</a></li>
+          <li><a href="#">Egzoz Pad</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">3D STİCKER <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">3D Kan Grubu</a></li>
+          <li><a href="#">3D Sticker</a></li>
+          <li><a href="#">3D Koruma Takozu Etketi</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">STİCKER <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Set Sticker</a></li>
+          <li><a href="#">A4 Sticker</a></li>
+          <li><a href="#">A5 Sticker</a></li>
+          <li><a href="#">Bisiklet Sticker</a></li>
+          <li><a href="#">CG Sticker</a></li>
+          <li><a href="#">Far Sticker</a></li>
+          <li><a href="#">10'lu Sticker</a></li>
+          <li><a href="#">Mobylette Sticker</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">METAL ÜRÜNLER <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Koruma Demirleri</a></li>
+          <li><a href="#">Radyatör Koruma</a></li>
+          <li><a href="#">Diğer Metal Ürünleri</a></li>
+          <li><a href="#">Basamak &amp; Paspas</a></li>
+          <li><a href="#">Sehpa Yüzüğü</a></li>
+          <li><a href="#">Grenaj Vidası</a></li>
+          <li><a href="#">Çektirme Aparatları</a></li>
+          <li><a href="#">Çeki Demiri</a></li>
+          <li><a href="#">Çanta Demirleri</a></li>
+          <li><a href="#">Balata</a></li>
+          <li><a href="#">Sissy Bar</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">PLASTİK ÜRÜNLER <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Arka Çanta (Topcase)</a></li>
+          <li><a href="#">Diğer Plastik Ürünler</a></li>
+          <li><a href="#">Performans Baga</a></li>
+          <li><a href="#">KM Koruyucu</a></li>
+          <li><a href="#">Elcik</a></li>
+          <li><a href="#">Anahtarlık</a></li>
+          <li><a href="#">Plakalık</a></li>
+          <li><a href="#">Anahtar Kılıfı</a></li>
+          <li><a href="#">Vites Çorabı</a></li>
+          <li><a href="#">Lastik &amp; Yanak Yazısı</a></li>
+          <li><a href="#">Temizlik &amp; Bakım Ürünleri</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">JANT ŞERİDİ <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Lüks Jant Şeridi</a></li>
+          <li><a href="#">Racing Jant Şeridi</a></li>
+          <li><a href="#">Rulet Jant Şeridi</a></li>
+          <li><a href="#">Reflektör &amp; Baskı Jant Şeridi</a></li>
+          <li><a href="#">Geniş Jant Şeridi</a></li>
+        </ul>
+      </li>
+      <li><a href="#">KORUMA TAKOZU</a></li>
+      <li class="has-dropdown">
+        <a href="#">TEKSTİL <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Buff - Bandana</a></li>
+          <li><a href="#">Amortisör Kılıfı</a></li>
+          <li><a href="#">Koltuk Kılıfı</a></li>
+          <li><a href="#">Maske</a></li>
+          <li><a href="#">Hidrolik Çorabı</a></li>
+          <li><a href="#">Bisiklet Kadro Koruyucu</a></li>
+          <li><a href="#">Bacak Çantası</a></li>
+          <li><a href="#">Diğer Tekstil Ürünleri</a></li>
+          <li><a href="#">T-Shirt</a></li>
+          <li><a href="#">Halı</a></li>
+        </ul>
+      </li>
+      <li><a href="#">FIRSAT ÜRÜNLERİ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Motor Filtre -->
+  <div class="motor-filter">
+    <div class="filter-label">
+      <i class="fas fa-motorcycle"></i> Motorunuzu Seçin!
+    </div>
+    <div class="filter-selects">
+      <select id="filterMarka" onchange="filterMarkaChange()">
+        <option value="">Marka seçiniz...</option>
+        <option value="bmw">BMW</option>
+        <option value="honda">HONDA</option>
+        <option value="yamaha">YAMAHA</option>
+        <option value="bajaj">BAJAJ</option>
+        <option value="kawasaki">KAWASAKİ</option>
+        <option value="ktm">KTM</option>
+        <option value="suzuki">SUZUKİ</option>
+        <option value="mondial">MONDİAL</option>
+        <option value="voge">VOGE</option>
+        <option value="cfmoto">CF MOTO</option>
+        <option value="rks">RKS</option>
+        <option value="kuba">KUBA</option>
+        <option value="arora">ARORA</option>
+        <option value="kanuni">KANUNİ</option>
+        <option value="tvs">TVS</option>
+        <option value="vespa">VESPA</option>
+        <option value="benelli">BENELLİ</option>
+        <option value="hero">HERO</option>
+        <option value="hyosung">HYOSUNG</option>
+        <option value="musatti">MUSATTI</option>
+      </select>
+      <select id="filterModel"><option value="">Lütfen Seçiniz</option></select>
+      <select id="filterYil"><option value="">Lütfen Seçiniz</option><option value="tum">TÜM ÜRÜNLER</option></select>
+      <button class="filter-btn" onclick="filterGit()">Filtreleme Sonuçlarını Göster...</button>
+    </div>
+  </div>
+
+  <!-- Hero Slider -->
+  <div class="hero-slider">
+    <div class="slides-wrapper" id="slidesWrapper">
+
+      <!-- Slide 1 - CF MOTO 250 SR -->
+      <div class="slide active">
+        <div class="slide-left">
+          <h1 class="slide-brand">CF MOTO</h1>
+          <h2 class="slide-sub">250 SR</h2>
+          <p class="slide-desc">UYUMLU ÜRÜNLER</p>
+          <a href="marka.html?marka=cfmoto&model=250-sr" class="hero-btn">Ürünleri Gör</a>
+        </div>
+        <div class="slide-right">
+          <div class="diamond-grid">
+            <div class="diamond"><i class="fas fa-paint-brush"></i><span>Tank Pad</span></div>
+            <div class="diamond"><i class="fas fa-star"></i><span>3D Sticker</span></div>
+            <div class="diamond"><i class="fas fa-cog"></i><span>Metal</span></div>
+            <div class="diamond"><i class="fas fa-circle"></i><span>Jant Şeridi</span></div>
+            <div class="diamond"><i class="fas fa-shield-alt"></i><span>Koruma</span></div>
+            <div class="diamond"><i class="fas fa-tag"></i><span>Sticker</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 - BAJAJ PULSAR -->
+      <div class="slide">
+        <div class="slide-left bajaj-bg">
+          <h1 class="slide-brand">PULSAR</h1>
+          <h2 class="slide-sub">NS 200</h2>
+          <p class="slide-desc">UYUMLU ÜRÜNLER</p>
+          <a href="marka.html?marka=bajaj&model=pulsar-ns-200" class="hero-btn">Ürünleri Gör</a>
+        </div>
+        <div class="slide-right">
+          <div class="diamond-grid">
+            <div class="diamond"><i class="fas fa-paint-brush"></i><span>Tank Pad</span></div>
+            <div class="diamond"><i class="fas fa-star"></i><span>3D Sticker</span></div>
+            <div class="diamond"><i class="fas fa-cog"></i><span>Metal</span></div>
+            <div class="diamond"><i class="fas fa-circle"></i><span>Jant Şeridi</span></div>
+            <div class="diamond"><i class="fas fa-shield-alt"></i><span>Koruma</span></div>
+            <div class="diamond"><i class="fas fa-tag"></i><span>Sticker</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 - YAMAHA NMAX -->
+      <div class="slide">
+        <div class="slide-left yamaha-bg">
+          <h1 class="slide-brand">NMAX</h1>
+          <h2 class="slide-sub">125</h2>
+          <p class="slide-desc">UYUMLU ÜRÜNLER</p>
+          <a href="marka.html?marka=yamaha&model=nmax-125" class="hero-btn">Ürünleri Gör</a>
+        </div>
+        <div class="slide-right">
+          <div class="diamond-grid">
+            <div class="diamond"><i class="fas fa-paint-brush"></i><span>Tank Pad</span></div>
+            <div class="diamond"><i class="fas fa-star"></i><span>3D Sticker</span></div>
+            <div class="diamond"><i class="fas fa-cog"></i><span>Metal</span></div>
+            <div class="diamond"><i class="fas fa-circle"></i><span>Jant Şeridi</span></div>
+            <div class="diamond"><i class="fas fa-shield-alt"></i><span>Koruma</span></div>
+            <div class="diamond"><i class="fas fa-tag"></i><span>Sticker</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="slider-prev" onclick="slideMove(-1)"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-next" onclick="slideMove(1)"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" onclick="slideTo(0)"></span>
+      <span class="dot" onclick="slideTo(1)"></span>
+      <span class="dot" onclick="slideTo(2)"></span>
+    </div>
+  </div>
+
+  <!-- EN YENİ ÜRÜNLER -->
+  <section class="home-section">
+    <div class="section-header">
+      <div class="stars">★★★★★</div>
+      <h2>EN YENİ ÜRÜNLER</h2>
+    </div>
+    <div class="urun-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('yeni',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="yeni-track">
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-star"></i></div><p class="uk-ad">3D Sticker Set 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Koruma Demiri 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-circle"></i></div><p class="uk-ad">Jant Şeridi 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shield-alt"></i></div><p class="uk-ad">Koruma Takozu 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tag"></i></div><p class="uk-ad">Set Sticker 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('yeni',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="tumunu-gor"><a href="#">Tümünü Gör</a></div>
+  </section>
+
+  <!-- 3'lü BANNER -->
+  <div class="banner-grid">
+    <a href="#" class="banner-kart banner-1">
+      <i class="fas fa-id-card"></i>
+      <span>FİRMAYA ÖZEL<br><strong>PLAKALIK</strong></span>
+    </a>
+    <a href="#" class="banner-kart banner-2">
+      <i class="fas fa-star"></i>
+      <span>ÖZEL TASARIM<br><strong>STİCKER</strong></span>
+    </a>
+    <a href="#" class="banner-kart banner-3">
+      <i class="fas fa-key"></i>
+      <span>FİRMAYA ÖZEL<br><strong>ANAHTARLIK</strong></span>
+    </a>
+  </div>
+
+  <!-- TANK PAD SET -->
+  <section class="home-section">
+    <div class="section-header-row">
+      <h3>Tank Pad Set</h3>
+      <a href="#" class="tumunu-link">Tümünü Gör</a>
+    </div>
+    <div class="urun-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('tankpad',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="tankpad-track">
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 002</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 003</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 004</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 005</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-paint-brush"></i></div><p class="uk-ad">Tank Pad Set 006</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('tankpad',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- KORUMA DEMİRLERİ -->
+  <section class="home-section">
+    <div class="section-header-row">
+      <h3>Koruma Demirleri</h3>
+      <a href="#" class="tumunu-link">Tümünü Gör</a>
+    </div>
+    <div class="urun-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('koruma',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="koruma-track">
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Motor Koruma Demiri 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Kuyruk Koruma Demiri</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Egzoz Koruma Demiri</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Far Koruma Demiri</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Radyatör Koruma</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-cog"></i></div><p class="uk-ad">Ayak Koruma Demiri</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('koruma',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- BASAMAK & PASPAS -->
+  <section class="home-section">
+    <div class="section-header-row">
+      <h3>Basamak &amp; Paspas</h3>
+      <a href="#" class="tumunu-link">Tümünü Gör</a>
+    </div>
+    <div class="urun-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('basamak',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="basamak-track">
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 001</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 002</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 003</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 004</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 005</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-shoe-prints"></i></div><p class="uk-ad">Basamak Paspas 006</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('basamak',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- BUFF BANDANA -->
+  <section class="home-section">
+    <div class="section-header-row">
+      <h3>Buff - Bandana</h3>
+      <a href="#" class="tumunu-link">Tümünü Gör</a>
+    </div>
+    <div class="urun-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('buff',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="buff-track">
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff Yamaha</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff Honda</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff Racing</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff Suzuki</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff KTM</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+        <div class="urun-kart"><div class="uk-img"><i class="fas fa-tshirt"></i></div><p class="uk-ad">Buff Kawasaki</p><div class="uk-stars">★★★★★</div><p class="uk-fiyat">Fiyat Güncelleniyor</p></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('buff',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ÖNE ÇIKAN KATEGORİLER -->
+  <section class="home-section one-cikan-section">
+    <div class="section-header">
+      <div class="stars">★★★★★</div>
+      <h2>ÖNE ÇIKAN KATEGORİLER</h2>
+    </div>
+    <div class="one-cat-grid">
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-paint-brush"></i></div><span>TANK PAD</span></a>
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-tag"></i></div><span>SET STİCKER</span></a>
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-tshirt"></i></div><span>TEKSTİL</span></a>
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-circle"></i></div><span>JANT ŞERİDİ</span></a>
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-shield-alt"></i></div><span>KORUMA TAKOZU</span></a>
+      <a href="#" class="one-cat"><div class="one-cat-img"><i class="fas fa-band-aid"></i></div><span>BUFF-BANDANA</span></a>
+    </div>
+    <div class="tumunu-gor"><a href="#">Tümünü Gör</a></div>
+  </section>
+
+  <!-- ÖNE ÇIKAN MARKALAR -->
+  <section class="home-section one-cikan-section">
+    <div class="section-header">
+      <div class="stars">★★★★★</div>
+      <h2>ÖNE ÇIKAN MARKALAR</h2>
+    </div>
+    <div class="marka-slider-wrap">
+      <button class="us-prev" onclick="urunSlide('markalar',-1)"><i class="fas fa-chevron-left"></i></button>
+      <div class="urun-slider" id="markalar-track">
+        <div class="marka-kart"><img src="logos/kuba.png" alt="KUBA"/><span>KUBA</span></div>
+        <div class="marka-kart"><img src="logos/ARORA (1).png" alt="ARORA"/><span>ARORA</span></div>
+        <div class="marka-kart"><img src="logos/Kanuni (1).png" alt="KANUNİ"/><span>KANUNİ</span></div>
+        <div class="marka-kart"><img src="logos/TVS.png" alt="TVS"/><span>TVS</span></div>
+        <div class="marka-kart"><img src="logos/Vespa (1).png" alt="VESPA"/><span>VESPA</span></div>
+        <div class="marka-kart"><img src="logos/Benelli.png" alt="BENELLİ"/><span>BENELLİ</span></div>
+        <div class="marka-kart"><img src="logos/Bmw.png" alt="BMW"/><span>BMW</span></div>
+        <div class="marka-kart"><img src="logos/honda.png" alt="HONDA"/><span>HONDA</span></div>
+      </div>
+      <button class="us-next" onclick="urunSlide('markalar',1)"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="tumunu-gor"><a href="#">Tümünü Gör</a></div>
+  </section>
+
+  <!-- WhatsApp Butonu -->
+  <a href="https://wa.me/908503462842" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i> WhatsApp Destek
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Aras Reklam Moto Aksesuar</h4>
+        <p>Motosiklet aksesuarlarında güvenilir adresiniz.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hızlı Linkler</h4>
+        <ul>
+          <li><a href="#">Hakkımızda</a></li>
+          <li><a href="#">İletişim</a></li>
+          <li><a href="#">Bayilik</a></li>
+          <li><a href="#">Kargo Takip</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>İletişim</h4>
+        <p><i class="fab fa-whatsapp"></i>05453505841</p>
+        <p><i class="fas fa-envelope"></i> info@arasreklam.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sosyal Medya</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aras Reklam Moto Aksesuar. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
